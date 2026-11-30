@@ -87,7 +87,7 @@ export default function ContactSection() {
 								</svg>
 							</motion.a>
 							<motion.a
-								href="www.linkedin.com/in/john-iliadis-48bb39452"
+								href="https://www.linkedin.com/in/john-iliadis-48bb39452/"
 								target="_blank"
 								rel="noopener noreferrer"
 								whileHover={{ scale: 1.05 }}
