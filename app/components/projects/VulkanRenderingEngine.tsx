@@ -58,6 +58,9 @@ export default function VulkanRenderingEngine()
 
           <h3 className="text-xl font-bold mb-2 mt-3">Shadow Mapping</h3>
           <img src="/vulkan_rendering_engine/shadow_mapping.png" alt="shadow mapping"/>
+
+          <h3 className="text-xl font-bold mb-2 mt-3">Wireframe Rendering</h3>
+          <img src="/vulkan_rendering_engine/wireframe.png" alt="wireframe rendering"/>
       </div>
     );
 }
