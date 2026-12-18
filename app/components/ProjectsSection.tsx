@@ -7,44 +7,60 @@ import VulkanRenderingEngine from './projects/VulkanRenderingEngine';
 import ProjectileMotionSimulator from './projects/ProjectileMotionSimulator';
 import PixelAdventure from './projects/PixelAdventure';
 import CloudArchitectureCapstone from './projects/CloudArchitectureCapstone';
+import DatabaseDesignCapstone from "./projects/DatabaseDesignCapstone";
+import SearchAlgorithms from "./projects/SearchAlgorithms";
 import NextHome from './projects/NextHome';
 
 const projects = [
 	{
 		title: 'Vulkan Rendering Engine',
-		description: 'A physically based forward+ rendering engine made with C++ using the Vulkan API.',
+		description: 'Designed and built a 3D graphics rendering engine in C++ 20 using the Vulkan API.',
 		image: '/IBL2_gizmo_bloom.png',
 		tags: ['C++', 'Vulkan'],
 		component: VulkanRenderingEngine,
 	},
 	{
 		title: 'Projectile Motion Simulator',
-		description: 'A physics-based simulator for modeling motion in two dimensions. Written in C++, using OpenGL.',
+		description: 'A physics-based simulator for modeling motion in two dimensions. Written in C++ using the OpenGL API.',
 		image: '/ProjectileMotion.png',
 		tags: ['C++', 'OpenGL'],
 		component: ProjectileMotionSimulator,
 	},
 	{
 		title: 'Pixel Adventure',
-		description: 'A fast-paced 2D platformer developed with C++, using SFML. Made with the pixel adventure assets from itch.io.',
+		description: 'A fast paced 2D platformer developed with SFML as the graphics library.',
 		image: '/PixelAdventure.png',
 		tags: ['C++', 'SFML', 'Tiled'],
 		component: PixelAdventure,
 	},
 	{
 		title: 'Next Home',
-		description: 'A high-distinction project involving the development of a real-estate web app for forecasting housing market dynamics.',
+		description: 'Developed a real-estate app for predicting housing market prices.',
 		image: '/pic2.png',
 		tags: ['React', 'Tailwind', 'D3.js', 'Fast API', 'Pandas', 'Scikit-learn'],
 		component: NextHome,
 	},
 	{
-		title: 'Cloud Architectures Capstone',
-		description: 'A high-distinction capstone project involving the design and architecture of a serverless AWS cloud solution.',
+		title: 'AWS Cloud Architectures Capstone',
+		description: 'Designed a serverless, highly available, multi-region AWS cloud solution for a media startup.',
 		image: '/CloudArchitectureDiagram.png',
 		tags: ['AWS', 'Cloud Computing', 'Serverless'],
 		component: CloudArchitectureCapstone,
 	},
+	{
+		title: 'Database Design Capstone',
+		description: 'A high-distinction capstone project for designing and building a relational database for a business.',
+		image: '/DatabaseDesign.png',
+		tags: ['Database Design', 'MySQL', 'PHP', 'Requirement Engineering'],
+		component: DatabaseDesignCapstone,
+	},
+	{
+		title: 'Grid Search',
+		description: 'A project for implementing various search algorithms for traversing a 2D grid.',
+		image: '/search.png',
+		tags: ['Python', 'Algorithms', 'Heuristic Search'],
+		component: SearchAlgorithms,
+	}
 ];
 
 export default function ProjectsSection() {

@@ -6,10 +6,10 @@ export default function PixelAdventure()
 
             <hr className={"mb-1 border-gray-400 border-t-1"}/>
             <ul className="list-disc list-outside pl-5 mt-4">
-                <li>A fast paced 2D platformer developed with SFML as the graphics library.</li>
-                <li>Implemented core systems, including physics, animations, GUI, and asset handling.</li>
-                <li>Parsed and managed world and configuration data with the nlohmann::json library.</li>
-                <li>Used the Tiled editor for map design and creation.</li>
+                <li>A <b>fast paced 2D platformer</b>  developed with SFML as the graphics library.</li>
+                <li>Applied game <b>design patterns</b> for handling game states, animations, and asset handling</li>
+                <li>Integrated JSON parsing and tiled maps for <b>data-driven</b> world and config management.</li>
+                <li>Implemented player and NPC controls, physics simulation, and collision detection systems.</li>
             </ul>
 
             <p className={"mt-1"}>GitHub Link: <a className={"text-blue-700 underline"} href="https://github.com/John-Iliadis/PixelAdventure">https://github.com/John-Iliadis/PixelAdventure</a></p>

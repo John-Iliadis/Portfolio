@@ -56,7 +56,7 @@ export default function ContactSection() {
 								Get in Touch
 							</motion.a>
 							<motion.a
-								href="/John Iliadis Resume.pdf"
+								href="/Ioannis Iliadis CV.pdf"
 								target="_blank"
 								whileHover={{ scale: 1.05 }}
 								whileTap={{ scale: 0.95 }}

@@ -6,11 +6,11 @@ export default function ProjectileMotionSimulator()
 
             <hr className={"mb-1 border-gray-400 border-t-1"}/>
             <ul className="list-disc list-outside pl-5 mt-4">
-                <li>A high-distinction project involving the development of a real-estate app for forecasting housing market dynamics.</li>
-                <li>Built a D3.js data visualization dashboard to present dynamic, interactive insights from the AI model&#39;s predictions.</li>
-                <li>Cleaned and processed a 2-million-record real estate dataset using Pandas to improve accuracy and reduce bias.</li>
-                <li>Used the Seaborn library to analyze the dataset and visualize feature relationships.</li>
-                <li>Trained a price prediction model using various machine learning algorithms, achieving 80% accuracy.</li>
+                <li>Developed a real-estate app for <b>predicting housing market dynamics</b> .</li>
+                <li>Processed over <b>2 million real estate records</b>  with Pandas to improve model accuracy and reduce bias.</li>
+                <li>Trained a price prediction model using various ML algorithms, <b>achieving 80% accuracy</b>.</li>
+                <li>Developed <b>RESTful API</b> endpoints using FastAPI to process property data and serve model predictions</li>
+                <li>Built a D3.js dashboard to present dynamic, interactive insights from model predictions.</li>
             </ul>
 
             <p className={"mt-1"}>GitHub Link: <a className={"text-blue-700 underline"} href="https://github.com/tranducanh2111/housing-market">https://github.com/tranducanh2111/housing-market</a></p>
@@ -19,11 +19,11 @@ export default function ProjectileMotionSimulator()
             <hr className={"mb-4 border-gray-400 border-t-1"}/>
 
             <ul className="list-disc list-outside pl-5">
-                <li>React and Tailwind was used for the frontend.</li>
-                <li>Fast API was used for the backend.</li>
-                <li>D3.js was used for data visualizations.</li>
-                <li>Pandas was used for data cleaning and processing.</li>
-                <li>Scikit-learn was used for the creation of the prediction model.</li>
+                <li><b>React</b> and <b>Tailwind</b> was used for the frontend.</li>
+                <li><b>Fast API</b> was used for the backend.</li>
+                <li><b>D3.js</b> was used for data visualizations.</li>
+                <li><b>Pandas</b> was used for data cleaning and processing.</li>
+                <li><b>Scikit-learn</b>  was used for the creation of the prediction model.</li>
             </ul>
 
             <h2 className="text-2xl font-bold mb-2 mt-4">Preview Video 1</h2>

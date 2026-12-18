@@ -1,7 +1,14 @@
-import { motion, AnimatePresence } from 'framer-motion';
-import React, {useEffect} from "react";
 
-export default function ProjectModal({ onClose, children }: { onClose: () => void, children: React.ReactNode }) {
+import { motion, AnimatePresence } from 'framer-motion';
+import React, { useEffect } from 'react';
+
+export default function ProjectModal({
+                                         onClose,
+                                         children
+                                     }: {
+    onClose: () => void;
+    children: React.ReactNode;
+}) {
 
     useEffect(() => {
         // Prevent scrolling
@@ -20,12 +27,14 @@ export default function ProjectModal({ onClose, children }: { onClose: () => voi
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
+                onClick={onClose}
             >
                 <motion.div
                     className="bg-gray-900 text-white max-w-5xl w-full p-6 rounded-xl overflow-y-auto max-h-[80vh] relative"
                     initial={{ scale: 0.9, opacity: 0 }}
                     animate={{ scale: 1, opacity: 1 }}
                     exit={{ scale: 0.9, opacity: 0 }}
+                    onClick={(e) => e.stopPropagation()}
                 >
                     <button
                         onClick={onClose}

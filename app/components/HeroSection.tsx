@@ -12,8 +12,8 @@ export default function HeroSection() {
 
 			<div id="Intro container" className="relative z-10 text-center bg-[#0f172a] rounded-2xl p-10">
 				<motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
-					<h1 className="text-5xl md:text-7xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">John Iliadis</h1>
-					<p className="text-xl md:text-2xl text-gray-300">Software Engineer</p>
+					<h1 className="text-5xl md:text-7xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500">Ioannis Iliadis</h1>
+					<p className="text-xl md:text-2xl text-gray-300">Computer Science Graduate</p>
 				</motion.div>
 			</div>
 
