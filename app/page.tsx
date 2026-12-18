@@ -1,5 +1,6 @@
 'use client';
 
+import { Analytics } from "@vercel/analytics/next"
 import HeroSection from './components/HeroSection';
 import ProjectsSection from './components/ProjectsSection';
 import SkillsSection from './components/SkillsSection';
@@ -12,6 +13,7 @@ export default function FrontendPortfolio() {
 			<SkillsSection />
 			<ProjectsSection />
 			<ContactSection />
+			<Analytics />
 		</main>
 	);
 }
