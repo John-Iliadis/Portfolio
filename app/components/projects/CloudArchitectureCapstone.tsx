@@ -7,7 +7,7 @@ export default function CloudArchitectureCapstone()
             <hr className={"mb-1 border-gray-400 border-t-1"}/>
             <p className={"mt-2"}>
                 A collaborative final project in AWS cloud computing. The purpose of the project was to create a cloud
-                architecture based on the client's business requirements.
+                architecture based on the client&#39;s business requirements.
             </p>
             
             <h2 className="text-2xl font-bold mb-2 mt-4">Details</h2>

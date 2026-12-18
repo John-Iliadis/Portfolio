@@ -57,7 +57,7 @@ const projects = [
 	{
 		title: 'Grid Search',
 		description: 'A project for implementing various search algorithms for traversing a 2D grid.',
-		image: '/search.png',
+		image: '/problem.jpg',
 		tags: ['Python', 'Algorithms', 'Heuristic Search'],
 		component: SearchAlgorithms,
 	}
